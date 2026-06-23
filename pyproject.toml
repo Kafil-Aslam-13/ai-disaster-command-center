@@ -1,6 +1,7 @@
 [project]
-name="ai-disaster-command-centre"
-version="0-1-0"
+name = "ai-disaster-command-centre"
+version = "0.1.0"
+
 description = "Enterprise AI-powered disaster response platform"
 requires-python = ">=3.11"
 
@@ -16,6 +17,8 @@ select = ["E" , "F" , "I"]
 [tool.mypy]
 python_version = "3.11"
 strict = true
+ignore_missing_imports = true
+
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
